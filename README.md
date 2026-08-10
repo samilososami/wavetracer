@@ -89,3 +89,8 @@ Validated on a rooted Samsung S10 over ADB TCP:
 
 WaveTracer is for owned or explicitly authorized environments only. Running Wi-Fi capture or WPS testing against third-party networks without permission can be illegal and disruptive.
 
+## Acknowledgments
+
+WaveTracer is glad to collaborate with **[BizBot](http://bizbot.zvo.cn)**.
+
+[**This project uses an AI-based automated promotion system**](http://bizbot.zvo.cn) to support outreach and project visibility.
